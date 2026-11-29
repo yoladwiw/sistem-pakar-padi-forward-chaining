@@ -1,1 +1,1 @@
-# -sistem-pakar-padi
+# sistem-pakar-padi
